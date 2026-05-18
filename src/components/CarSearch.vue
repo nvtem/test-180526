@@ -28,7 +28,7 @@
 import { computed, onMounted, reactive, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import type { Car } from '@/types/Car'
-import { api } from '@/api'
+import { getCars } from '@/api/cars'
 
 import CarSearchFilters from '@/components/CarSearchFilters.vue'
 import CarSearchResult from '@/components/CarSearchResult.vue'
@@ -135,12 +135,10 @@ async function fetchCars() {
       params.price_lte = filters.priceTo
     }
 
-    const response = await api.get('/cars', {
-      params,
-    })
+    const response = await getCars(params)
 
-    cars.value = response.data.data
-    total.value = response.data.items
+    cars.value = response.data
+    total.value = response.items
   } catch (error) {
     console.error(error)
   } finally {
