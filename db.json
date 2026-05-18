@@ -1,0 +1,245 @@
+{
+  "cars": [
+    {
+      "id": 1,
+      "name": "BMW M3",
+      "price": 1200,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "BMW"
+    },
+    {
+      "id": 2,
+      "name": "BMW M5",
+      "price": 1800,
+      "hasImage": false,
+      "image": "",
+      "brand": "BMW"
+    },
+    {
+      "id": 3,
+      "name": "BMW X5",
+      "price": 2500,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "BMW"
+    },
+    {
+      "id": 4,
+      "name": "Audi A4",
+      "price": 1300,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Audi"
+    },
+    {
+      "id": 5,
+      "name": "Audi A6",
+      "price": 1700,
+      "hasImage": false,
+      "image": "",
+      "brand": "Audi"
+    },
+    {
+      "id": 6,
+      "name": "Audi Q7",
+      "price": 3200,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Audi"
+    },
+    {
+      "id": 7,
+      "name": "Mercedes C200",
+      "price": 1400,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Mercedes"
+    },
+    {
+      "id": 8,
+      "name": "Mercedes E63",
+      "price": 3500,
+      "hasImage": false,
+      "image": "",
+      "brand": "Mercedes"
+    },
+    {
+      "id": 9,
+      "name": "Mercedes GLE",
+      "price": 4100,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Mercedes"
+    },
+    {
+      "id": 10,
+      "name": "Toyota Camry",
+      "price": 900,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Toyota"
+    },
+    {
+      "id": 11,
+      "name": "Toyota Corolla",
+      "price": 800,
+      "hasImage": false,
+      "image": "",
+      "brand": "Toyota"
+    },
+    {
+      "id": 12,
+      "name": "Toyota Land Cruiser",
+      "price": 5000,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Toyota"
+    },
+    {
+      "id": 13,
+      "name": "Honda Civic",
+      "price": 1000,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Honda"
+    },
+    {
+      "id": 14,
+      "name": "Honda Accord",
+      "price": 1500,
+      "hasImage": false,
+      "image": "",
+      "brand": "Honda"
+    },
+    {
+      "id": 15,
+      "name": "Honda CR-V",
+      "price": 2200,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Honda"
+    },
+    {
+      "id": 16,
+      "name": "Ford Focus",
+      "price": 700,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Ford"
+    },
+    {
+      "id": 17,
+      "name": "Ford Mustang",
+      "price": 2700,
+      "hasImage": false,
+      "image": "",
+      "brand": "Ford"
+    },
+    {
+      "id": 18,
+      "name": "Ford Explorer",
+      "price": 3300,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Ford"
+    },
+    {
+      "id": 19,
+      "name": "Volkswagen Golf",
+      "price": 1100,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Volkswagen"
+    },
+    {
+      "id": 20,
+      "name": "Volkswagen Passat",
+      "price": 1600,
+      "hasImage": false,
+      "image": "",
+      "brand": "Volkswagen"
+    },
+
+    {
+      "id": 21,
+      "name": "Volkswagen Tiguan",
+      "price": 2400,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Volkswagen"
+    },
+    {
+      "id": 22,
+      "name": "Tesla Model 3",
+      "price": 4500,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Tesla"
+    },
+    {
+      "id": 23,
+      "name": "Tesla Model S",
+      "price": 6200,
+      "hasImage": false,
+      "image": "",
+      "brand": "Tesla"
+    },
+    {
+      "id": 24,
+      "name": "Tesla Model X",
+      "price": 7100,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Tesla"
+    },
+    {
+      "id": 25,
+      "name": "Nissan Altima",
+      "price": 1300,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Nissan"
+    },
+    {
+      "id": 26,
+      "name": "Nissan GTR",
+      "price": 5800,
+      "hasImage": false,
+      "image": "",
+      "brand": "Nissan"
+    },
+    {
+      "id": 27,
+      "name": "Nissan X-Trail",
+      "price": 2300,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Nissan"
+    },
+    {
+      "id": 28,
+      "name": "Hyundai Elantra",
+      "price": 900,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Hyundai"
+    },
+    {
+      "id": 29,
+      "name": "Hyundai Sonata",
+      "price": 1400,
+      "hasImage": false,
+      "image": "",
+      "brand": "Hyundai"
+    },
+    {
+      "id": 30,
+      "name": "Hyundai Tucson",
+      "price": 2100,
+      "hasImage": true,
+      "image": "https://placehold.co/600x400",
+      "brand": "Hyundai"
+    }
+  ]
+}
